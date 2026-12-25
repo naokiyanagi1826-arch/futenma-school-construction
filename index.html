@@ -97,7 +97,12 @@ footer{background:#0b252c;color:#fff;padding:36px clamp(20px,5vw,82px);display:f
 .supervisor-source{font-size:.9rem;margin:.75rem 0 0}
 @media(max-width:640px){.term-titles{grid-template-columns:1fr}}
 </style>
-</head>
+<style>
+#readManga{display:flex;align-items:center;gap:clamp(9px,2vw,28px);width:min(92%,1040px);margin:32px auto;background:#073e55;color:white;border-radius:16px;overflow:hidden;padding-right:3%;font-size:clamp(15px,2.2vw,26px);line-height:1.45;text-decoration:none}
+#readManga span{width:clamp(76px,17vw,154px);aspect-ratio:1;flex:none;background:url(story.png) top left/202% auto}
+#readManga small{display:block;color:#ffe377;font-size:.72em;margin-bottom:4px}
+#readManga b{margin-left:auto;color:#073e55;background:#ffda58;white-space:nowrap;padding:.5em .8em;border-radius:3em;font-size:.76em}
+#readManga:hover b{background:white}</style></head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
   <header class="site-header" id="top">
@@ -172,7 +177,7 @@ footer{background:#0b252c;color:#fff;padding:36px clamp(20px,5vw,82px);display:f
       </div>
     </section>
 
-    <section class="about section" id="about" aria-labelledby="about-title">
+    <a id="readManga" href="manga.html"><span></span><strong><small>マンガでわかる　普天間高校</small>校舎はどうやって建て替えるの？</strong><b>読む ›</b></a><section class="about section" id="about" aria-labelledby="about-title">
       <div class="section-head reveal">
         <div class="section-no">02</div>
         <div><p class="kicker">PROJECT OUTLINE</p><h2 id="about-title">工事概要</h2></div>
