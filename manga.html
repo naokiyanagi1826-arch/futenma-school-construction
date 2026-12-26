@@ -11,8 +11,7 @@ p{position:relative;margin:12px 0 12px 5%;background:white;border:2px solid;bord
 .c0{margin:12px 5% 12px 0;border-radius:20px 20px 20px 3px;background:#fff3da}
 b{display:block;font-size:12px;color:#036686}.c0 b,.c3 b{color:#ac4114}.c3{background:#ffedb2}.copy a{display:inline-block;font-size:14px;margin:10px}dialog{width:min(96vw,1100px);padding:12px;text-align:center;font-weight:bold}dialog::backdrop{background:#021623dd}dialog img{max-height:70dvh;object-fit:contain}dialog button{margin:10px}
 @media(max-width:780px),(pointer:coarse) and (max-height:540px){
-body{overflow:hidden}header,footer{height:48px;font-size:12px}main{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:calc(100dvh - 96px);margin-top:48px;padding:0}
-article{flex:0 0 100%;height:100%;min-height:0;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:10px;display:block}
+header,footer{height:48px;font-size:12px}main{padding:52px 0 calc(56px + env(safe-area-inset-bottom))}article{min-height:0;display:block;padding:10px;scroll-margin-top:48px}
 .sheet{display:block;max-width:480px;margin:auto;border-width:2px;box-shadow:3px 3px}
 .pic{width:min(100%,40dvh);margin:auto}.pic:has(img){width:100%}.copy{padding:10px 12px}p,.c0{font-size:14px;margin-block:6px;padding:5px 10px;line-height:1.45}b{font-size:11px;display:inline;margin-right:8px}strong{font-size:12px}h2{margin:6px 0;font-size:19px}
 }
@@ -29,10 +28,10 @@ em{display:inline-block;font:700 12px sans-serif;color:#71430b;background:#ffeaa
 .c3 span{background-image:url(face-shisa.png)}
 .c3 p{background:#fff2c8}
 @media(max-width:780px),(pointer:coarse) and (max-height:540px){
-.line{margin:7px 0;gap:6px}.line span{width:43px}.line p{padding:6px 9px}aside,small{font-size:12px}aside{margin-bottom:6px}.pic{width:min(100%,35dvh)}em{font-size:11px;margin-left:3px;padding:4px}
+.line{margin:7px 0;gap:6px}.line span{width:43px}.line p{padding:6px 9px}aside,small{font-size:12px}aside{margin-bottom:6px}.pic{width:min(100%,390px)}em{font-size:11px;margin-left:3px;padding:4px}
 }
 
-.teams{background:#09374b;color:white;padding:28px;font-weight:700;text-align:center}.sum{font-size:24px}.sum mark{background:none;color:#ffdc60;font-size:1.35em}
+.teams{background:#09374b;color:white;padding:28px;font-weight:700;text-align:center}.sum{font-size:24px}.breakdown{font-size:1.15em;color:#fff;margin:5px 0}.sum mark{background:none;color:#ffdc60;font-size:1.35em}
 .pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:16px 0}.pair div{padding:16px 4px;background:#e1f6f3;color:#09374b;border-radius:12px}.pair div:last-child{background:#ffdf78}.pair b{display:block;font-size:28px;margin:0;color:inherit}
 .sites a{display:block;text-decoration:none;background:white;color:#073e55;padding:10px;margin-top:8px;border-radius:8px}.sites a:hover,.sites a:focus-visible{background:#ffdf78}
 @media(max-width:780px),(pointer:coarse) and (max-height:540px){.teams{padding:10px;font-size:13px}.sum{font-size:16px}.pair{margin:5px 0}.pair div{padding:3px}.pair b{display:inline;font-size:16px;margin-right:5px}.sites a{padding:5px;margin-top:4px}}
@@ -43,23 +42,23 @@ em{display:inline-block;font:700 12px sans-serif;color:#71430b;background:#ffeaa
 </div></div></article><article aria-label="2 / 8"><div class="sheet"><div class="pic" role="img" aria-label="新人監督が仮設校舎を紹介する" style="background-position:100% 0%"></div><div class="copy"><strong>01　準備</strong><em>別の会社が担当</em><h2>仮設校舎が先なのは、なぜ？</h2><div class="line c1"><span role="img" aria-label="新人監督" title="新人監督"></span><p>そのとおり！　Ｂ棟を取り壊す前に、別の会社が２階建ての仮設校舎を２棟建てたんだ。</p></div><div class="line c0"><span role="img" aria-label="普天間高校の生徒" title="普天間高校の生徒"></span><p>先に教室を用意しておけば、引っ越したあとも授業を続けられますね。</p></div>
 <button data-src="plan1.png" data-tip="図の右側、ピンク色の２列が仮設校舎。">＋ 配置図で場所を見る</button>
 </div></div></article><article aria-label="3 / 8"><div class="sheet"><div class="pic" role="img" aria-label="引っ越しの箱に乗ったシーサー監督" style="background-position:0% 50%"></div><div class="copy"><strong>02　引っ越しと解体</strong><em>別の会社が担当</em><h2>さよなら、Ｂ棟</h2><div class="line c3"><span role="img" aria-label="シーサー監督" title="シーサー監督"></span><p>机も本も仮設校舎へお引っ越し！　ぼくの席もあるかな？</p></div><div class="line c2"><span role="img" aria-label="ベテラン監督" title="ベテラン監督"></span><p>みんなが移ったあと、別の会社が古いＢ棟を取り壊したんだ。これを「解体」というよ。</p></div><div class="line c0"><span role="img" aria-label="普天間高校の生徒" title="普天間高校の生徒"></span><p>その跡地で、今の工事が始まったんですね！</p></div>
-<button data-src="plan2.png" data-tip="左下の青い部分が、解体するＢ棟だよ。">＋ 配置図で場所を見る</button>
+<button data-src="plan2.png" data-tip="左下の青い部分が、解体したＢ棟だよ。">＋ 配置図で場所を見る</button>
 </div></div></article><article aria-label="4 / 8"><div class="sheet"><div class="pic" role="img" aria-label="ラフテレーンクレーンを背景にタブレットを確認するベテラン監督と新人監督" style="background-position:100% 50%"></div><div class="copy"><strong>03　本工事</strong><em>私たちの担当は建築２工区</em><h2>Ｂ棟の跡地に、新校舎！</h2><div class="line c2"><span role="img" aria-label="ベテラン監督" title="ベテラン監督"></span><p>そうだよ。タブレットで図面を見てみよう。新校舎は１工区と２工区に分けて、別々のチームが同時に建てているんだ。</p></div><div class="line c0"><span role="img" aria-label="普天間高校の生徒" title="普天間高校の生徒"></span><p>「２工区」って、２階を造るチームのことですか？</p></div>
-<button data-src="plan3.png" data-tip="さっきのＢ棟の場所に、新校舎が重なるよ。">＋ 配置図で場所を見る</button>
-</div></div></article><article aria-label="5 / 8"><div class="sheet"><div class="pic" role="img" aria-label="普天間高校の新校舎完成予想図。手前の白い建物が建築２工区" style="background-position:100% -50%"><img src="school.png" alt="新校舎完成予想図"></div><div class="copy"><strong>03　本工事・完成予想図</strong><em>私たちの担当は建築２工区</em><h2>２工区はどこ？</h2><div class="line c1"><span role="img" aria-label="新人監督" title="新人監督"></span><p>「工区」は、工事を分けて担当する範囲のこと。階数とは違うんだ。僕たちが担当する建築２工区は、この図の手前側の建物だよ。</p></div><div class="line c3"><span role="img" aria-label="シーサー監督" title="シーサー監督"></span><p>茶色の縦じまが目印さ。テニスコートのすぐ向こうを見てね！</p></div>
+<button data-src="plan3.png" data-tip="Ｂ棟があった場所に新しく校舎を建てるよ。">＋ 配置図で場所を見る</button>
+</div></div></article><article aria-label="5 / 8"><div class="sheet"><div class="pic" role="img" aria-label="普天間高校の新校舎完成予想図。手前の白い建物が建築２工区" style="background-position:100% -50%"><img src="school.png" alt="新校舎完成予想図"></div><div class="copy"><strong>03　本工事・完成予想図</strong><em>私たちの担当は建築２工区</em><h2>２工区はどこ？</h2><div class="line c1"><span role="img" aria-label="新人監督" title="新人監督"></span><p>「工区」は、工事を分けて担当する範囲のこと。階数とは違うんだ。僕たちが担当する建築２工区は、この完成予想図の手前側の建物だよ。</p></div><div class="line c3"><span role="img" aria-label="シーサー監督" title="シーサー監督"></span><p>木目調のアルミルーバーが目印さ。テニスコートのすぐ向こうを見てね！</p></div>
 <button data-src="school.png" data-tip="設計段階のイメージです。実際の完成状況とは異なる場合があります。">＋ 完成予想図を拡大</button>
 </div></div></article><article id="jv" aria-label="6 / 8"><div class="sheet"><div class="teams">
-<div class="sum">新校舎を建てる <mark>６社</mark></div>
+<div class="sum">新校舎をつくる <mark>１０社</mark></div><div class="breakdown">建築６社 ＋ 設備４社</div>
 <div class="pair"><div>建築１工区<br><b>３社</b>別のＪＶ</div><span>＋</span><div>建築２工区<br><b>３社</b>私たちのＪＶ</div></div>
 <div class="sites">２工区の３社の公式サイト<a target="_blank" rel="noopener" href="https://yushi-k.com/">有限会社有志建設 ↗</a><a target="_blank" rel="noopener" href="https://kuniyoshigumi.com/">有限会社国吉組 ↗</a><a target="_blank" rel="noopener" href="https://www.marugen-c.co.jp/">株式会社丸元建設 ↗</a></div></div>
 <div class="copy"><strong>03　本工事・チーム紹介</strong><h2>ＪＶって、どんなチーム？</h2>
 <div class="line c0"><span role="img" aria-label="普天間高校の生徒"></span><p>「ＪＶ」って、会社の名前ですか？</p></div>
 <div class="line c2"><span role="img" aria-label="ベテラン監督"></span><p>ＪＶ（ジョイント・ベンチャー）は、複数の会社が力を合わせて工事をするチームだよ。今回のように、その工事のために組むのが「特定建設工事共同企業体」なんだ。</p></div>
-<div class="line c1"><span role="img" aria-label="新人監督"></span><p>１工区は別の３社、２工区は有志建設・国吉組・丸元建設の３社。２つのＪＶ、合わせて６社で協力して新校舎を建てているよ。</p></div>
-<div class="line c3"><span role="img" aria-label="シーサー監督"></span><p>２工区の３社は、それぞれホームページを公開しているよ。会社名からのぞいてみてね！</p></div>
+<div class="line c1"><span role="img" aria-label="新人監督"></span><p>１工区は別の３社、２工区は有志建設・国吉組・丸元建設の３社。この２つのＪＶ、合わせて６社が建築を担当しているよ。</p></div>
+<div class="line c3"><span role="img" aria-label="シーサー監督"></span><p>建築の６社のほかに、設備を担当する会社が４社あるよ。新校舎づくりには、合わせて１０社が関わっているんだ！</p></div><div class="line c0"><span role="img" aria-label="普天間高校の生徒"></span><p>１０社も！？　毎日見ていた工事の裏で、そんなにたくさんの会社が力を合わせていたんですね！</p></div><div class="line c3"><span role="img" aria-label="シーサー監督"></span><p>建築２工区の３社は、それぞれホームページを公開しているよ。会社名からのぞいてみてね！</p></div>
 </div></div></article><article aria-label="7 / 8"><div class="sheet"><div class="pic" role="img" aria-label="新しい教室に本を運ぶ生徒とシーサー監督" style="background-position:0% 100%"></div><div class="copy"><strong>04　本工事のあと</strong><em>別の会社が担当</em><h2>新しい教室へ、もう一度お引っ越し</h2><div class="line c0"><span role="img" aria-label="普天間高校の生徒" title="普天間高校の生徒"></span><p>新校舎が使えるようになったら、仮設校舎はどうするんですか？</p></div><div class="line c1"><span role="img" aria-label="新人監督" title="新人監督"></span><p>新校舎へ引っ越して、授業ができるようになったら、別の会社が仮設校舎を解体するよ。</p></div><div class="line c3"><span role="img" aria-label="シーサー監督" title="シーサー監督"></span><p>ぼくの席も、今度は窓ぎわがいいなあ。</p></div>
 <button data-src="plan4.png" data-tip="右側の青い２列が、役目を終えた仮設校舎。">＋ 配置図で場所を見る</button>
-</div></div></article><article aria-label="8 / 8"><div class="sheet"><div class="pic" role="img" aria-label="夕暮れの校門で手を振る生徒と監督たち" style="background-position:100% 100%"></div><div class="copy"><strong>05　次の工事</strong><em>別の会社が担当</em><h2>最後に、Ａ棟へ</h2><div class="line c2"><span role="img" aria-label="ベテラン監督" title="ベテラン監督"></span><p>その次は、古いＡ棟の解体だよ。この工事も、私たちとは別の会社が担当するんだ。</p></div><div class="line c0"><span role="img" aria-label="普天間高校の生徒" title="普天間高校の生徒"></span><p>そっか。明日も授業ができるように、先に教室を用意してから、古い校舎を取り壊すんだ！</p></div><div class="line c3"><span role="img" aria-label="シーサー監督" title="シーサー監督"></span><p>大正解！　明日、校門を通るときは、Ｂ棟があった場所に注目だね。</p></div>
+</div></div></article><article aria-label="8 / 8"><div class="sheet"><div class="pic" role="img" aria-label="夕暮れの校門で手を振る生徒と監督たち" style="background-position:100% 100%"></div><div class="copy"><strong>05　次の工事</strong><em>別の会社が担当</em><h2>最後に、Ａ棟へ</h2><div class="line c2"><span role="img" aria-label="ベテラン監督" title="ベテラン監督"></span><p>その次は、古いＡ棟の解体だよ。この工事も、私たちとは別の会社が担当するんだ。</p></div><div class="line c0"><span role="img" aria-label="普天間高校の生徒" title="普天間高校の生徒"></span><p>そっか。明日も授業ができるように、先に教室を用意してから、古い校舎を取り壊すんだ！</p></div><div class="line c3"><span role="img" aria-label="シーサー監督" title="シーサー監督"></span><p>大正解！　明日、校門を通るときは、Ｂ棟があった場所に注目だね。</p></div><div class="line c0"><span role="img" aria-label="普天間高校の生徒"></span><p>今までは「いつ完成するのかな」って、そればかり気になってました。でも、いつもどおり授業を受けられるのも、工事の順番を考えてくれたおかげなんですね。新しい教室からどんな景色が見えるか、楽しみです！</p></div>
 <button data-src="plan5.png" data-tip="図の左上、青くなったところがＡ棟だよ。">＋ 配置図で場所を見る</button>
 <a href="index.html#progress">工事の進み具合を見る →</a></div></div></article></main>
 <footer><button id="prev">‹ 前へ</button><span aria-live="polite"></span><button id="next">次へ ›</button></footer>
@@ -68,14 +67,13 @@ em{display:inline-block;font:700 12px sans-serif;color:#71430b;background:#ffeaa
 const slides=[...document.querySelectorAll('article')],main=document.querySelector('main'),modal=document.querySelector('dialog'),prev=document.querySelector('#prev'),next=document.querySelector('#next')
 let pos=0
 function update(){
-const horizontal=getComputedStyle(main).display==='flex'
-pos=horizontal?Math.round(main.scrollLeft/main.clientWidth):slides.reduce((n,s,i)=>s.getBoundingClientRect().top<=innerHeight/2?i:n,0)
+pos=slides.reduce((n,s,i)=>s.getBoundingClientRect().top<=innerHeight/2?i:n,0)
 prev.disabled=pos===0;next.textContent=pos===slides.length-1?'最初へ':'次へ ›'
-document.querySelector('footer span').textContent=(pos+1)+' / '+slides.length+'　'+(horizontal?'横にスワイプ':'下にスクロール')
+document.querySelector('footer span').textContent=(pos+1)+' / '+slides.length+'　'+'下にスクロール'
 }
-function go(i){const el=slides[(i+slides.length)%slides.length];if(getComputedStyle(main).display==='flex'){el.scrollTop=0;main.scrollTo({left:el.offsetLeft})}else el.scrollIntoView()}
+function go(i){slides[(i+slides.length)%slides.length].scrollIntoView({block:'start'})}
 prev.onclick=()=>go(pos-1);next.onclick=()=>go(pos+1)
-main.onscroll=window.onscroll=window.onresize=update;update()
+window.onscroll=window.onresize=update;update()
 document.onkeydown=e=>{if(modal.open)return;if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()}
 document.querySelectorAll('[data-src]').forEach(b=>b.onclick=()=>{modal.querySelector('img').src=b.dataset.src;modal.querySelector('div').textContent=b.dataset.tip;modal.showModal()})
 modal.querySelector('button').onclick=()=>modal.close()
