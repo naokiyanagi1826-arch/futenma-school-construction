@@ -102,7 +102,19 @@ footer{background:#0b252c;color:#fff;padding:36px clamp(20px,5vw,82px);display:f
 #readManga span{width:clamp(76px,17vw,154px);aspect-ratio:1;flex:none;background:url(story.png) top left/202% auto}
 #readManga small{display:block;color:#ffe377;font-size:.72em;margin-bottom:4px}
 #readManga b{margin-left:auto;color:#073e55;background:#ffda58;white-space:nowrap;padding:.5em .8em;border-radius:3em;font-size:.76em}
-#readManga:hover b{background:white}</style></head>
+#readManga:hover b{background:white}</style><style>
+.term-dialog .word-intro{margin:0 0 1rem;padding:0 0 .85rem;border-bottom:1px solid #c9dbd7;color:#104e48;font-size:clamp(1.08rem,3.7vw,1.35rem);line-height:1.5;font-weight:800}
+.word-intro small{display:block;font-size:.8rem;letter-spacing:.04em;color:#506863;margin-bottom:.35rem}
+.term-dialog .field-shot{margin:1rem auto;max-width:28rem;background:#eef6f3;border-radius:12px;overflow:hidden;user-select:none;-webkit-touch-callout:none}
+.term-dialog .field-shot img{display:block;width:100%;height:auto;pointer-events:none}
+.term-dialog .field-shot figcaption{padding:.65rem .9rem;font-size:.89rem;line-height:1.7;color:#194740;text-align:left}
+.field-shot b{display:block;color:#156258}
+.term-dialog .quiz{background:#fff5d7;border:1px solid #dfc478;border-radius:14px;text-align:left;margin:1.2rem 0 .8rem;padding:.85rem 1rem;color:#41351e;font-size:.98rem;line-height:1.75}
+.quiz summary{cursor:pointer;font-weight:bold}.quiz summary::after{display:block;content:'答えを見る ＋';color:#795015;font-size:.88rem}.quiz[open] summary::after{content:'答えを閉じる −'}
+.quiz div{border-top:1px dashed #dfc478;margin-top:.6rem;padding-top:.6rem}
+.term-dialog .ref{display:block;color:#165753;font-size:.84rem;text-decoration:underline}
+.term-dialog .term-turn dd{line-height:1.85;overflow-wrap:anywhere}
+</style></head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
   <header class="site-header" id="top">
@@ -798,10 +810,22 @@ Promise.resolve(JSON.parse(document.querySelector('#progress-data').textContent)
     <h2 id="title-term-safety-meeting">災害防止協議会</h2>
     <form method="dialog"><button class="term-close" autofocus>閉じる</button></form>
   </header>
-  <div class="term-dialog-body">
-    <dl><div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>新人監督</span></dt><dd>災害防止協議会って、どんなことをするんですか？</dd></div>
-<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>現場で働く会社が集まって、作業中の事故やけがを防ぐために、危険な場所や作業の注意点を共有する会だよ。</dd></div>
-<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>12月25日には、打ち合わせに加えて、現場を歩いて安全を確認するパトロールも行ったよ。</dd></div></dl>
+  <div class="term-dialog-body"><div class="word-intro"><small>さいがいぼうしきょうぎかい</small>工事がお休みでも、なぜ集まるの？</div><dl><div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>12月は２工区の工事が止まっていたのに、25日にみんなで集まりましたよね。何を相談するんですか？</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>それが「安全衛生災害防止協議会」だよ。現場では「災害防止協議会」とも呼ぶ。いろいろな会社の人が、仕事中のけがや事故を防ぐために、作業予定と気をつける場所を持ち寄るんだ。</dd></div>
+<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>「災害」って聞くと、台風を思い浮かべるよね。ここでは、つまずいて転んだり、車とぶつかったりすることも話題になるよ。</dd></div>
+<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>12月に作業をした人が集まったんですか？</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>ここで見るのは来月の予定だよ。この現場では毎月末に１回、翌月の工事に関わる人たちが集まるんだ。まず、いつ、どこで、どんな作業をするのかを説明する。この作業の流れを「工程」というよ。</dd></div>
+<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>だから２工区の工事が止まっていた12月にも集まったんだね。１月４日の再開に向けて、みんなの予定を合わせておけるから！</dd></div>
+</dl><figure class="field-shot" oncontextmenu="return false"><img draggable="false" loading="lazy" alt="現場関係者が集まった安全衛生災害防止協議会" src="dec-2026-safety-meeting.jpg"><figcaption><b>12月25日　安全衛生災害防止協議会</b>一社ずつの予定を重ねてみると、何が見えてくるかな？</figcaption></figure><dl><div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>たとえば、ある会社が朝９時にトラックで資材を運んでくるとしますよね。それだけなら、いつもの作業です。</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>では、別の会社が同じ時刻に、荷下ろし場所の前を通って道具を運ぶ予定だったら？</dd></div>
+<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>あっ、人とトラックが同じ場所に集まってしまう！　別々の予定表を見ているだけじゃ気づけませんね。</dd></div>
+<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>学校の時間割でも、２クラスが同じ時間に体育館を使うことになったら、先に相談するよね。</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>そう。時間をずらすのか、通り道を分けるのか。誰が関係者に伝えるかまで決めておくんだ。これは話し合いの一例だよ。</dd></div>
+<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>予定を調整したら、次は安全教育ですね。どんなことを学ぶんですか？</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>たとえば、トラックの運転席からは見えにくい場所があること。どこに危険があるか、どうすれば事故を防げるかをみんなで学ぶ。最後に現場を一緒に歩いて確かめるのが「安全パトロール」だよ。</dd></div>
+</dl><figure class="field-shot" oncontextmenu="return false"><img draggable="false" loading="lazy" alt="安全衛生災害防止協議会の現場パトロール" src="dec-2026-safety-patrol.jpg"><figcaption><b>12月25日　現場パトロール</b>安全パトロールの様子。図面だけでは気づきにくいこと、何があるかな？</figcaption></figure><dl><div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>だから、会議室を出て、みんなで歩いたんですね。</dd></div>
+<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>そうさ。図面ではまっすぐな道でも、資材が積んであったら向こうが見えないかもしれない。歩く人の目の高さで見ると、発見があるんだよ！</dd></div>
+</dl><details class="quiz"><summary>シーサー監督の一問<br>トラックの到着が１時間遅れたら、何をもう一度見比べる？</summary><div>変更後の到着時刻と、その時間に同じ場所を使うほかの人の予定だよ。時間がずれると、重なる作業も変わるんだ。</div></details><a class="ref" href="https://jsite.mhlw.go.jp/tokyo-roudoukyoku/content/contents/002212568.pdf#page=54" target="_blank" rel="noopener">東京労働局｜建設現場の安全管理と巡視 ↗</a>
     
   </div>
 </dialog>
@@ -810,16 +834,20 @@ Promise.resolve(JSON.parse(document.querySelector('#progress-data').textContent)
     <h2 id="title-term-site-supervisors">現場代理人と監理技術者</h2>
     <form method="dialog"><button class="term-close" autofocus>閉じる</button></form>
   </header>
-  <div class="term-dialog-body">
-    <dl><div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>新人監督</span></dt><dd>現場代理人（げんばだいりにん）って、どんな仕事をするんですか？</dd></div>
-<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>工事を請け負った会社に代わって、現場全体の運営をまとめる人だよ。発注者と打ち合わせをしたり、協力会社どうしの作業を調整したりするんだ。</dd></div>
-<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>たとえば、工事車両が出入りするとき。登下校の時間や人の通り道を考えて、車を入れる時間や誘導の方法を関係者と調整する。学校のみんなや近所の方の安全にもつながる仕事だよ。</dd></div>
-<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>新人監督</span></dt><dd>じゃあ、監理技術者（かんりぎじゅつしゃ）は、どんな仕事をするんですか？</dd></div>
-<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>工事の進め方を技術面からまとめる人だよ。作業の手順や工程を管理して、鉄筋が図面どおりに組まれているかなど、工事の品質を確認する。作業する人には、安全に進めるための手順や注意点も伝えるんだ。</dd></div>
-<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>たとえば、クレーンで資材を運ぶとき。どの順番で作業するか、作業する人と重機の動きが重ならないかを、始める前に考えておく。作業の進め方を決めることも、安全につながるんだね。</dd></div>
-<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>新人監督</span></dt><dd>二つの役割は、別々の人が担当するんですか？ 一人で両方を担当することもできるんですか？</dd></div>
-<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>別々の人が分担することもあるよ。同じ工事なら、契約上の条件と監理技術者に必要な要件を満たしたうえで、一人が両方を担当することもできる。それを「兼任（けんにん）」というんだ。</dd></div>
-<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>一人で兼任するときも、二つの役割があるよ。さっきの例なら、車がいつ出入りするかを関係者と調整するのは現場運営。資材をどう運び、どんな手順で作業するかを考えるのは技術面の管理。どちらも、事故を防ぐために作業が始まる前からやっていることなんだね。</dd></div></dl>
+  <div class="term-dialog-body"><div class="word-intro"><small>げんばだいりにん・かんりぎじゅつしゃ</small>同じ現場に、なぜ二つの肩書き？</div><dl><div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>「現場代理人」って、誰の代理なんですか？　学校の先生の代理……ではないですよね？</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>工事を請け負った会社の代理だよ。契約で任された範囲で、会社を代表して現場を運営する。工事を注文した側を「発注者」と呼ぶんだけど、その発注者との打ち合わせも大切な仕事だ。</dd></div>
+<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>今日は１台のトラックを追いかけてみよう。明日の朝、校舎に使う鉄筋が届くよ。ちょうど登校時間と重なりそうだ！</dd></div>
+<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>校門の前は生徒でいっぱいです。到着時刻を変えられるか、運送会社に聞いてみたいです。</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>いい着眼点だね。学校側や発注者、協力会社と相談して、搬入時間や車の誘導を調整する。こうした現場全体の段取りが、現場代理人の仕事の一例だよ。</dd></div>
+<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>じゃあ、もう一人の「監理技術者」は何を見るんですか？</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>工事の技術面をまとめる人だよ。施工計画を立て、作業の順序や進み具合、出来上がりの品質を管理する。現場で働く人たちに技術上の指導もするんだ。</dd></div>
+<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>さっきの鉄筋、今度はトラックから降ろすところを想像してね。クレーンで運ぶ範囲に、ほかの作業をする人がいたら困るよね。</dd></div>
+<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>作業が重ならないように、順番も考えるんですね。鉄筋を組み終えたら、次は何を見ますか？</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>たとえば鉄筋の太さ、間隔、位置が図面どおりか。コンクリートを流すと見えなくなるから、隠れる前に確認する。ここが技術面での腕の見せどころだ。</dd></div>
+<div class="term-turn is-rookie"><dt><img src="face-rookie.png" width="46" height="46" loading="lazy" alt=""><span>若手監督</span></dt><dd>名札に二つの肩書きが並んでいたら、一人で両方を担当しているんですか？</dd></div>
+<div class="term-turn is-veteran"><dt><img src="face-veteran.png" width="46" height="46" loading="lazy" alt=""><span>ベテラン監督</span></dt><dd>そういう場合もあるよ。同じ工事で、必要な資格や配置の要件を満たしていて、契約でも認められていれば、一人で兼ねられるんだ。「兼任」というよ。別々の人が担当する現場もある。</dd></div>
+<div class="term-turn is-shisa"><dt><img src="face-shisa.png" width="46" height="46" loading="lazy" alt=""><span>シーサー監督</span></dt><dd>鉄筋が届く前の相談も、届いてからの確認も大切だね。一人が両方の帽子をかぶっても、仕事が一つ減るわけじゃないんだ！</dd></div>
+</dl><details class="quiz"><summary>シーサー監督の一問<br>鉄筋が届く時刻の調整と、鉄筋の間隔の確認。技術面の管理に当たるのは？</summary><div>図面と鉄筋の間隔を照らし合わせる方だよ。搬入の調整は現場運営の例。実際には、どちらも周りの人と連携して進めるよ。</div></details>
     <p class="supervisor-source"><a href="https://www.mlit.go.jp/totikensangyo/const/content/001851644.pdf#page=8">参考資料（国土交通省）</a></p>
   </div>
 </dialog>
@@ -827,7 +855,11 @@ Promise.resolve(JSON.parse(document.querySelector('#progress-data').textContent)
 (() => {
   const openTerm = (button) => {
     const dialog = document.getElementById('dialog-' + button.dataset.term);
-    if (dialog && !dialog.open) dialog.showModal();
+    if (dialog && !dialog.open) {
+    dialog.querySelectorAll('details').forEach(item=>item.open=false);
+    dialog.showModal();
+    dialog.querySelector('.term-dialog-body').scrollTop=0;
+  }
   };
   document.querySelectorAll('.term-title-button').forEach((button) => {
     const dialog = document.getElementById('dialog-' + button.dataset.term);
